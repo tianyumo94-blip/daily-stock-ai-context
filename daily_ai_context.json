@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 17:50:51",
+  "generated_at": "2026-12-05 09:44:26",
   "signal_date": "2026-12-04",
   "market_data_end_date": "2026-12-04",
   "source": "dashboard_live.csv",
@@ -11,7 +11,7 @@
     "dual_signal_count": 1,
     "sector_count": 45,
     "avg_dd60": 0.28968254255885384,
-    "avg_vol20": 0.030740061217302023,
+    "avg_vol20": 0.03074006121730205,
     "avg_chip_winner": 0.3252766935419262
   },
   "top_sectors": [
@@ -914,7 +914,7 @@
       "confirmed_count": 6,
       "average_score": 0.9321105263157895,
       "t5_sample_size": 1779,
-      "t5_average_return": 0.0026538465025832715,
+      "t5_average_return": 0.002653846502583272,
       "t5_positive_rate": 0.47892074198988194,
       "t20_sample_size": 1371,
       "t20_average_return": -0.015139383703534902,
@@ -994,7 +994,7 @@
       "confirmed_count": 9,
       "average_score": 0.8202149999999999,
       "t5_sample_size": 1822,
-      "t5_average_return": -0.00961376414731646,
+      "t5_average_return": -0.009613764147316458,
       "t5_positive_rate": 0.4176728869374314,
       "t20_sample_size": 1350,
       "t20_average_return": -0.03194353489732959,
@@ -1154,7 +1154,7 @@
       "confirmed_count": 0,
       "average_score": 0.7526499999999999,
       "t5_sample_size": 1555,
-      "t5_average_return": -0.01745780684795855,
+      "t5_average_return": -0.017457806847958553,
       "t5_positive_rate": 0.40385852090032154,
       "t20_sample_size": 1090,
       "t20_average_return": -0.025953957300915965,
@@ -1234,7 +1234,7 @@
       "confirmed_count": 20,
       "average_score": 0.8687000000000001,
       "t5_sample_size": 883,
-      "t5_average_return": -0.031745200640242124,
+      "t5_average_return": -0.03174520064024214,
       "t5_positive_rate": 0.34541336353340885,
       "t20_sample_size": 418,
       "t20_average_return": -0.0952110895756838,
@@ -1310,13 +1310,13 @@
   ],
   "market_risk": {
     "overall": {
-      "score": 39.833380971806854,
+      "score": 43.01573047502135,
       "band": "正常",
       "available": 6,
       "total": 6
     },
     "technology": {
-      "score": 44.292597776236406,
+      "score": 43.54258366870959,
       "band": "正常",
       "available": 4,
       "total": 4
