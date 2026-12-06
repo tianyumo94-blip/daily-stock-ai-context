@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 17:54:00",
+  "generated_at": "2026-12-06 09:43:57",
   "signal_date": "2026-12-04",
   "market_data_end_date": "2026-12-04",
   "source": "dashboard_live.csv",
@@ -914,7 +914,7 @@
       "confirmed_count": 6,
       "average_score": 0.9321105263157895,
       "t5_sample_size": 1779,
-      "t5_average_return": 0.002653846502583272,
+      "t5_average_return": 0.0026538465025832706,
       "t5_positive_rate": 0.47892074198988194,
       "t20_sample_size": 1371,
       "t20_average_return": -0.015139383703534902,
@@ -1154,10 +1154,10 @@
       "confirmed_count": 0,
       "average_score": 0.7526499999999999,
       "t5_sample_size": 1555,
-      "t5_average_return": -0.017457806847958553,
+      "t5_average_return": -0.01745780684795855,
       "t5_positive_rate": 0.40385852090032154,
       "t20_sample_size": 1090,
-      "t20_average_return": -0.025953957300915965,
+      "t20_average_return": -0.025953957300915962,
       "t20_positive_rate": 0.336697247706422,
       "top_candidates": [
         {
@@ -1234,7 +1234,7 @@
       "confirmed_count": 20,
       "average_score": 0.8687000000000001,
       "t5_sample_size": 883,
-      "t5_average_return": -0.03174520064024214,
+      "t5_average_return": -0.031745200640242124,
       "t5_positive_rate": 0.34541336353340885,
       "t20_sample_size": 418,
       "t20_average_return": -0.0952110895756838,
