@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 17:50:12",
+  "generated_at": "2026-12-12 17:48:20",
   "signal_date": "2026-12-11",
   "market_data_end_date": "2026-12-11",
   "source": "dashboard_live.csv",
@@ -11,7 +11,7 @@
     "dual_signal_count": 0,
     "sector_count": 43,
     "avg_dd60": 0.29023952190321217,
-    "avg_vol20": 0.03245481021413327,
+    "avg_vol20": 0.03245481021413328,
     "avg_chip_winner": 0.36248263722497853
   },
   "top_sectors": [
@@ -914,10 +914,10 @@
       "confirmed_count": 6,
       "average_score": 0.930805,
       "t5_sample_size": 1915,
-      "t5_average_return": 0.002829444822074716,
+      "t5_average_return": 0.0028294448220747173,
       "t5_positive_rate": 0.48093994778067883,
       "t20_sample_size": 1509,
-      "t20_average_return": -0.01762723822611784,
+      "t20_average_return": -0.017627238226117847,
       "t20_positive_rate": 0.4254473161033797,
       "top_candidates": [
         {
@@ -994,10 +994,10 @@
       "confirmed_count": 20,
       "average_score": 0.914345,
       "t5_sample_size": 1962,
-      "t5_average_return": -0.008807770988173194,
+      "t5_average_return": -0.00880777098817319,
       "t5_positive_rate": 0.42507645259938837,
       "t20_sample_size": 1545,
-      "t20_average_return": -0.03771399235585332,
+      "t20_average_return": -0.037713992355853335,
       "t20_positive_rate": 0.31909385113268607,
       "top_candidates": [
         {
@@ -1237,7 +1237,7 @@
       "t5_average_return": -0.0286430415012831,
       "t5_positive_rate": 0.3564453125,
       "t20_sample_size": 609,
-      "t20_average_return": -0.10066430966824377,
+      "t20_average_return": -0.10066430966824376,
       "t20_positive_rate": 0.15435139573070608,
       "top_candidates": [
         {
@@ -1316,7 +1316,7 @@
       "total": 6
     },
     "technology": {
-      "score": 34.26845045554761,
+      "score": 35.01731153743138,
       "band": "正常",
       "available": 4,
       "total": 4
