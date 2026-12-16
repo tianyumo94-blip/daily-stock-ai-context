@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 17:52:24",
+  "generated_at": "2026-12-16 18:28:47",
   "signal_date": "2026-12-16",
   "market_data_end_date": "2026-12-16",
   "source": "dashboard_live.csv",
@@ -11,7 +11,7 @@
     "dual_signal_count": 0,
     "sector_count": 35,
     "avg_dd60": 0.3017231634734146,
-    "avg_vol20": 0.034486655593770274,
+    "avg_vol20": 0.03448665559377028,
     "avg_chip_winner": 0.36084604361150324
   },
   "top_sectors": [
