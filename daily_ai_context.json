@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 21:27:21",
+  "generated_at": "2026-12-18 10:54:43",
   "signal_date": "2026-12-17",
   "market_data_end_date": "2026-12-17",
   "source": "dashboard_live.csv",
@@ -889,8 +889,8 @@
       "t5_average_return": 0.0006538591838068065,
       "t5_positive_rate": 0.4759092322039167,
       "t20_sample_size": 3217,
-      "t20_average_return": -0.011282611859874166,
-      "t20_positive_rate": 0.43985079266397265,
+      "t20_average_return": -0.010074396466593267,
+      "t20_positive_rate": 0.44327012744793287,
       "top_candidates": []
     },
     {
@@ -914,7 +914,7 @@
       "confirmed_count": 10,
       "average_score": 0.9319849999999998,
       "t5_sample_size": 1995,
-      "t5_average_return": 0.003235068435810361,
+      "t5_average_return": 0.0032350684358103616,
       "t5_positive_rate": 0.49022556390977445,
       "t20_sample_size": 1589,
       "t20_average_return": -0.016281265281157125,
@@ -994,11 +994,11 @@
       "confirmed_count": 14,
       "average_score": 0.87658,
       "t5_sample_size": 2042,
-      "t5_average_return": -0.00782776559869113,
+      "t5_average_return": -0.0068293834482119715,
       "t5_positive_rate": 0.4314397649363369,
       "t20_sample_size": 1625,
-      "t20_average_return": -0.035408298930957725,
-      "t20_positive_rate": 0.3243076923076923,
+      "t20_average_return": -0.03463691294510195,
+      "t20_positive_rate": 0.33476923076923076,
       "top_candidates": [
         {
           "stock_code": "600198.SH",
@@ -1154,10 +1154,10 @@
       "confirmed_count": 0,
       "average_score": 0.8565882352941177,
       "t5_sample_size": 1775,
-      "t5_average_return": -0.017235474193224565,
-      "t5_positive_rate": 0.39943661971830985,
+      "t5_average_return": -0.016487006138118345,
+      "t5_positive_rate": 0.39887323943661973,
       "t20_sample_size": 1358,
-      "t20_average_return": -0.03492937523987249,
+      "t20_average_return": -0.035623751702391314,
       "t20_positive_rate": 0.3240058910162003,
       "top_candidates": [
         {
@@ -1234,11 +1234,11 @@
       "confirmed_count": 20,
       "average_score": 0.9076000000000001,
       "t5_sample_size": 1104,
-      "t5_average_return": -0.02662673448764046,
-      "t5_positive_rate": 0.365036231884058,
+      "t5_average_return": -0.02566112602480194,
+      "t5_positive_rate": 0.3704710144927536,
       "t20_sample_size": 687,
-      "t20_average_return": -0.09189493735143324,
-      "t20_positive_rate": 0.1819505094614265,
+      "t20_average_return": -0.09401015961926906,
+      "t20_positive_rate": 0.1848617176128093,
       "top_candidates": [
         {
           "stock_code": "920906.BJ",
@@ -1310,13 +1310,13 @@
   ],
   "market_risk": {
     "overall": {
-      "score": 26.94155554379597,
+      "score": 27.149384353946274,
       "band": "低风险",
       "available": 6,
       "total": 6
     },
     "technology": {
-      "score": 41.278505805590896,
+      "score": 43.332217121216,
       "band": "正常",
       "available": 4,
       "total": 4
@@ -1325,14 +1325,14 @@
   },
   "opportunity_tracking": {
     "tracked_count": 3761,
-    "active_count": 1185,
+    "active_count": 1186,
     "realizing_count": 622,
     "accelerating_count": 119,
     "weak_count": 2527,
-    "expired_count": 14,
+    "expired_count": 13,
     "avg_current_return": -0.08138831026236613,
-    "avg_max_return": 0.12465737619586317,
-    "avg_max_drawdown": -0.249968664327338,
+    "avg_max_return": 0.12486792881902893,
+    "avg_max_drawdown": -0.25012488856050874,
     "top_sector": "渔业",
     "top_sector_avg_return": 0.39801880106075777
   },
@@ -1396,7 +1396,7 @@
     {
       "状态": "加速中",
       "推荐日期": "2026-10-29",
-      "持有交易日": 34,
+      "持有交易日": 35,
       "股票代码": "002032.SZ",
       "股票名称": "苏泊尔",
       "板块": "家用电器",
@@ -1405,7 +1405,7 @@
       "最大收益": "38.07%",
       "最大回撤": "-3.45%",
       "T+5": "5.93%",
-      "T+10": "7.69%"
+      "T+10": "5.62%"
     },
     {
       "状态": "加速中",
