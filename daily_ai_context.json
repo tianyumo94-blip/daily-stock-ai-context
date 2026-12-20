@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 21:30:06",
+  "generated_at": "2026-12-20 09:49:43",
   "signal_date": "2026-12-18",
   "market_data_end_date": "2026-12-18",
   "source": "dashboard_live.csv",
@@ -886,10 +886,10 @@
       "confirmed_count": 38,
       "average_score": 0.6451325,
       "t5_sample_size": 3217,
-      "t5_average_return": 0.0006538591838068068,
+      "t5_average_return": 0.0006538591838068056,
       "t5_positive_rate": 0.4759092322039167,
       "t20_sample_size": 3217,
-      "t20_average_return": -0.011282611859874163,
+      "t20_average_return": -0.01128261185987416,
       "t20_positive_rate": 0.43985079266397265,
       "top_candidates": [
         {
@@ -980,10 +980,10 @@
       "confirmed_count": 7,
       "average_score": 0.9319849999999998,
       "t5_sample_size": 2055,
-      "t5_average_return": 0.0030751598098200947,
+      "t5_average_return": 0.0030751598098200956,
       "t5_positive_rate": 0.4905109489051095,
       "t20_sample_size": 1646,
-      "t20_average_return": -0.013721665255591294,
+      "t20_average_return": -0.013721665255591297,
       "t20_positive_rate": 0.4349939246658566,
       "top_candidates": [
         {
@@ -1060,7 +1060,7 @@
       "confirmed_count": 12,
       "average_score": 0.8499749999999999,
       "t5_sample_size": 2102,
-      "t5_average_return": -0.007137567600775528,
+      "t5_average_return": -0.00713756760077553,
       "t5_positive_rate": 0.4333967649857279,
       "t20_sample_size": 1685,
       "t20_average_return": -0.035857438669020796,
@@ -1220,10 +1220,10 @@
       "confirmed_count": 0,
       "average_score": 0.883,
       "t5_sample_size": 1835,
-      "t5_average_return": -0.017095180378592135,
+      "t5_average_return": -0.01709518037859214,
       "t5_positive_rate": 0.3994550408719346,
       "t20_sample_size": 1418,
-      "t20_average_return": -0.031051067735001932,
+      "t20_average_return": -0.03105106773500194,
       "t20_positive_rate": 0.33568406205923834,
       "top_candidates": [
         {
@@ -1300,7 +1300,7 @@
       "confirmed_count": 20,
       "average_score": 0.9898999999999999,
       "t5_sample_size": 1164,
-      "t5_average_return": -0.02566225601292288,
+      "t5_average_return": -0.025662256012922883,
       "t5_positive_rate": 0.36168384879725085,
       "t20_sample_size": 747,
       "t20_average_return": -0.07934321817325171,
