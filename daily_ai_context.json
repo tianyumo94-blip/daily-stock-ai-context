@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 17:51:20",
+  "generated_at": "2026-12-27 17:47:59",
   "signal_date": "2026-12-25",
   "market_data_end_date": "2026-12-25",
   "source": "dashboard_live.csv",
@@ -11,7 +11,7 @@
     "dual_signal_count": 2,
     "sector_count": 49,
     "avg_dd60": 0.28473727294120615,
-    "avg_vol20": 0.02922049122159454,
+    "avg_vol20": 0.029220491221594556,
     "avg_chip_winner": 0.3203068471882776
   },
   "top_sectors": [
@@ -886,7 +886,7 @@
       "confirmed_count": 40,
       "average_score": 0.75206,
       "t5_sample_size": 3337,
-      "t5_average_return": -0.0018220122904090746,
+      "t5_average_return": -0.0018220122904090772,
       "t5_positive_rate": 0.46149235840575364,
       "t20_sample_size": 3217,
       "t20_average_return": -0.010998416840257867,
@@ -980,7 +980,7 @@
       "confirmed_count": 8,
       "average_score": 0.9319849999999998,
       "t5_sample_size": 2193,
-      "t5_average_return": 0.0022718515597765997,
+      "t5_average_return": 0.0022718515597765984,
       "t5_positive_rate": 0.4847241222070223,
       "t20_sample_size": 1779,
       "t20_average_return": -0.010943660752969169,
@@ -1060,7 +1060,7 @@
       "confirmed_count": 13,
       "average_score": 0.849795,
       "t5_sample_size": 2241,
-      "t5_average_return": -0.007703490059778261,
+      "t5_average_return": -0.007703490059778262,
       "t5_positive_rate": 0.43105756358768405,
       "t20_sample_size": 1822,
       "t20_average_return": -0.03460124102191918,
@@ -1220,10 +1220,10 @@
       "confirmed_count": 0,
       "average_score": 0.8248421052631578,
       "t5_sample_size": 1972,
-      "t5_average_return": -0.016237062899773117,
+      "t5_average_return": -0.016237062899773114,
       "t5_positive_rate": 0.39858012170385393,
       "t20_sample_size": 1555,
-      "t20_average_return": -0.025570763897623312,
+      "t20_average_return": -0.025570763897623316,
       "t20_positive_rate": 0.3665594855305466,
       "top_candidates": [
         {
@@ -1300,7 +1300,7 @@
       "confirmed_count": 20,
       "average_score": 0.8844999999999998,
       "t5_sample_size": 1304,
-      "t5_average_return": -0.023218249656694306,
+      "t5_average_return": -0.02321824965669431,
       "t5_positive_rate": 0.36503067484662577,
       "t20_sample_size": 883,
       "t20_average_return": -0.06792989600468212,
@@ -1382,7 +1382,7 @@
       "total": 6
     },
     "technology": {
-      "score": 28.810980184166855,
+      "score": 27.752382863581133,
       "band": "低风险",
       "available": 4,
       "total": 4
