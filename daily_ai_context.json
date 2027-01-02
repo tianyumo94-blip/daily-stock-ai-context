@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 17:48:22",
+  "generated_at": "2027-01-02 17:48:16",
   "signal_date": "2026-12-31",
   "market_data_end_date": "2026-12-31",
   "source": "dashboard_live.csv",
@@ -886,10 +886,10 @@
       "confirmed_count": 39,
       "average_score": 0.8977794871794873,
       "t5_sample_size": 3497,
-      "t5_average_return": -0.004007927654627568,
+      "t5_average_return": -0.004007927654627567,
       "t5_positive_rate": 0.446382613668859,
       "t20_sample_size": 3217,
-      "t20_average_return": -0.010863867559093302,
+      "t20_average_return": -0.0108638675590933,
       "t20_positive_rate": 0.44140503574759093,
       "top_candidates": [
         {
@@ -983,7 +983,7 @@
       "t5_average_return": 0.0016420929192886204,
       "t5_positive_rate": 0.4801762114537445,
       "t20_sample_size": 1858,
-      "t20_average_return": -0.011399302232317858,
+      "t20_average_return": -0.011399302232317854,
       "t20_positive_rate": 0.44402583423035524,
       "top_candidates": [
         {
@@ -1060,7 +1060,7 @@
       "confirmed_count": 20,
       "average_score": 0.9136849999999999,
       "t5_sample_size": 2319,
-      "t5_average_return": -0.009100082852930244,
+      "t5_average_return": -0.009100082852930243,
       "t5_positive_rate": 0.42647692971108236,
       "t20_sample_size": 1902,
       "t20_average_return": -0.03502592523912954,
@@ -1376,7 +1376,7 @@
   ],
   "market_risk": {
     "overall": {
-      "score": 34.615827711254035,
+      "score": 34.68527215569848,
       "band": "正常",
       "available": 6,
       "total": 6
